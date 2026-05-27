@@ -1,0 +1,1040 @@
+[
+  {
+    "id": 1,
+    "name": "Ngopi Sek Mas",
+    "category": "Minuman",
+    "description": "Kedai kopi dengan berbagai pilihan kopi spesialti dan suasana yang nyaman untuk bersantai.",
+    "story": "Ngopi Sek Mas didirikan pada tahun 2015 oleh sekelompok pecinta kopi yang ingin menghadirkan cita rasa kopi terbaik kepada masyarakat. Kami hanya menggunakan biji kopi pilihan yang diolah dengan teknik terbaik untuk memastikan setiap cangkir kopi memberikan pengalaman yang tak terlupakan.",
+    "address": "Jl. Raya ITS",
+    "phone": "081234567890",
+    "latitude": -7.275884233114674,
+    "longitude": 112.79192708460566,
+    "placeGallery": ["/img/umkm/1.png"],
+    "menuGallery": [
+      "/img/gallery-umkm/ngopi-sek-mas/1.png",
+      "/img/gallery-umkm/ngopi-sek-mas/2.png",
+      "/img/gallery-umkm/ngopi-sek-mas/3.png",
+      "/img/gallery-umkm/ngopi-sek-mas/4.png",
+      "/img/gallery-umkm/ngopi-sek-mas/5.png",
+      "/img/gallery-umkm/ngopi-sek-mas/6.png",
+      "/img/gallery-umkm/ngopi-sek-mas/7.png"
+    ],
+    "googleMapsEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1978.8453085580559!2d112.79120447105!3d-7.27600129935749!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7fb0040487d65%3A0xede9970d203511ee!2sNgopi%20Sek%20Mas!5e0!3m2!1sid!2sid!4v1762112743345!5m2!1sid!2sid",
+    "rating": 4.5,
+    "isOpen": true,
+    "isFeatured": false,
+    "isWeeklyWow": true,
+    "facilities": ["Area Merokok", "Parkir"],
+    "products": [
+      {
+        "name": "Americano",
+        "price": 8000
+      },
+      {
+        "name": "Vanila Latte",
+        "price": 10000
+      },
+      {
+        "name": "Aren Coffe",
+        "price": 10000
+      },
+      {
+        "name": "Hazelnut Coffe",
+        "price": 10000
+      },
+      {
+        "name": "Green Tea",
+        "price": 10000
+      },
+      {
+        "name": "Chocolate",
+        "price": 10000
+      }
+    ],
+    "operationalHours": [
+      {
+        "day": "Senin",
+        "hours": "09:00 - 17:00",
+        "isOpen": true
+      },
+      {
+        "day": "Selasa",
+        "hours": "09:00 - 17:00",
+        "isOpen": true
+      },
+      {
+        "day": "Rabu",
+        "hours": "09:00 - 17:00",
+        "isOpen": true
+      },
+      {
+        "day": "Kamis",
+        "hours": "09:00 - 17:00",
+        "isOpen": true
+      },
+      {
+        "day": "Jumat",
+        "hours": "09:00 - 17:00",
+        "isOpen": true
+      },
+      {
+        "day": "Sabtu",
+        "hours": "09:00 - 17:00",
+        "isOpen": true
+      },
+      {
+        "day": "Minggu",
+        "hours": "09:00 - 17:00",
+        "isOpen": true
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Es Teler Sultan",
+    "category": "Minuman",
+    "description": "Es teler segar dengan buah-buahan pilihan dan topping lengkap yang menyegarkan di cuaca panas.",
+    "story": "Es Teler Sultan hadir sejak 2018 dengan komitmen menghadirkan es teler berkualitas dengan buah-buahan segar pilihan. Setiap gelas es teler kami dibuat dengan penuh cinta dan kehati-hatian untuk memberikan kesegaran maksimal bagi pelanggan.",
+    "address": "Jl. Raya ITS, Surabaya",
+    "phone": "081234567891",
+    "latitude": -7.275884233114674,
+    "longitude": 112.79192708460566,
+    "placeGallery": ["/img/umkm/es-teler-sultan.png"],
+    "menuGallery": [
+      "/img/gallery-umkm/es-teler-sultan/1.png",
+      "/img/gallery-umkm/es-teler-sultan/2.png",
+      "/img/gallery-umkm/es-teler-sultan/3.png",
+      "/img/gallery-umkm/es-teler-sultan/4.png"
+    ],
+    "googleMapsEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1978.8453085580559!2d112.79120447105!3d-7.27600129935749!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7fb0040487d65%3A0xede9970d203511ee!2sNgopi%20Sek%20Mas!5e0!3m2!1sid!2sid!4v1762112743345!5m2!1sid!2sid",
+    "rating": 4.6,
+    "isOpen": true,
+    "isFeatured": true,
+    "isWeeklyWow": false,
+    "facilities": ["Parkir", "Tempat Duduk", "Takeaway"],
+    "products": [
+      {
+        "name": "Es Teler Nangka",
+        "price": 10000
+      },
+      {
+        "name": "Es Cendol Nangka",
+        "price": 8000
+      },
+      {
+        "name": "Es Cendol Durian",
+        "price": 12000
+      },
+      {
+        "name": "Es Teler Durian",
+        "price": 15000
+      }
+    ],
+    "operationalHours": [
+      {
+        "day": "Senin",
+        "hours": "09:00 - 17:00",
+        "isOpen": true
+      },
+      {
+        "day": "Selasa",
+        "hours": "09:00 - 17:00",
+        "isOpen": true
+      },
+      {
+        "day": "Rabu",
+        "hours": "09:00 - 17:00",
+        "isOpen": true
+      },
+      {
+        "day": "Kamis",
+        "hours": "09:00 - 17:00",
+        "isOpen": true
+      },
+      {
+        "day": "Jumat",
+        "hours": "09:00 - 17:00",
+        "isOpen": true
+      },
+      {
+        "day": "Sabtu",
+        "hours": "09:00 - 17:00",
+        "isOpen": true
+      },
+      {
+        "day": "Minggu",
+        "hours": "09:00 - 17:00",
+        "isOpen": true
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Srikandi Fried Chicken",
+    "category": "Makanan",
+    "description": "Ayam goreng crispy dengan bumbu rempah khas Indonesia yang gurih dan renyah di setiap gigitan.",
+    "story": "Srikandi Fried Chicken berdiri sejak 2016 dengan resep warisan turun temurun. Kami menggunakan ayam kampung pilihan dan bumbu rempah rahasia yang membuat ayam goreng kami istimewa. Setiap potongan ayam dimarinasi dengan sempurna untuk menghasilkan cita rasa yang khas dan tak terlupakan.",
+    "address": "Jl. Mulyosari, Surabaya",
+    "phone": "089677730609",
+    "latitude": -7.281841971565787,
+    "longitude": 112.78359577574385,
+    "placeGallery": ["/img/umkm/srikandi.png"],
+    "menuGallery": [
+      "/img/gallery-umkm/srikandi/1.png",
+      "/img/gallery-umkm/srikandi/2.png",
+      "/img/gallery-umkm/srikandi/3.png",
+      "/img/gallery-umkm/srikandi/4.png",
+      "/img/gallery-umkm/srikandi/5.png",
+      "/img/gallery-umkm/srikandi/6.png"
+    ],
+    "googleMapsEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.6390860781144!2d112.78359577574385!3d-7.281841971565787!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7fb002c0dd1db%3A0x8df11f8fa6216438!2sSrikandi%20Fried%20Chicken!5e0!3m2!1sid!2sid!4v1762162677969!5m2!1sid!2sid",
+    "rating": 4.7,
+    "isOpen": true,
+    "isFeatured": true,
+    "isWeeklyWow": false,
+    "facilities": ["Dine In", "Takeaway", "Parkir", "WiFi Gratis"],
+    "products": [
+      {
+        "name": "Geprek Super Hemat",
+        "price": 10000
+      },
+      {
+        "name": "Dada/Paha Atas",
+        "price": 10000
+      },
+      {
+        "name": "Sayap/Paha Bawah",
+        "price": 9000
+      },
+      {
+        "name": "Sayap/Paha Bawah + Nasi",
+        "price": 10000
+      },
+      {
+        "name": "Dada/Paha Atas + Nasi",
+        "price": 13000
+      },
+      {
+        "name": "Sayap/Paha Bawah + Nasi + Minum",
+        "price": 13000
+      },
+      {
+        "name": "Dada/Paha Atas + Nasi + Minum",
+        "price": 15000
+      },
+      {
+        "name": "Nasi",
+        "price": 3000
+      },
+      {
+        "name": "Hot Lava",
+        "price": 3000
+      },
+      {
+        "name": "Keju",
+        "price": 3000
+      },
+      {
+        "name": "Es Teh",
+        "price": 3000
+      },
+      {
+        "name": "Air Mineral",
+        "price": 3000
+      }
+    ],
+    "operationalHours": [
+      {
+        "day": "Senin",
+        "hours": "07:00 - 23:00",
+        "isOpen": true
+      },
+      {
+        "day": "Selasa",
+        "hours": "07:00 - 23:00",
+        "isOpen": true
+      },
+      {
+        "day": "Rabu",
+        "hours": "07:00 - 23:00",
+        "isOpen": true
+      },
+      {
+        "day": "Kamis",
+        "hours": "07:00 - 23:00",
+        "isOpen": true
+      },
+      {
+        "day": "Jumat",
+        "hours": "07:00 - 23:00",
+        "isOpen": true
+      },
+      {
+        "day": "Sabtu",
+        "hours": "07:00 - 23:00",
+        "isOpen": true
+      },
+      {
+        "day": "Minggu",
+        "hours": "07:00 - 23:00",
+        "isOpen": true
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Warung Emmak Bu Aisyatun",
+    "category": "Makanan",
+    "description": "Warung makan rumahan dengan menu masakan Jawa yang lezat dan harga terjangkau, cocok untuk makan sehari-hari.",
+    "story": "Warung Emmak dikelola oleh Bu Aisyatun sejak 2010. Dengan resep masakan rumahan yang autentik, warung ini menjadi favorit warga sekitar untuk menikmati makanan Jawa yang enak dan mengenyangkan. Setiap masakan dibuat dengan penuh kasih sayang seperti memasak untuk keluarga sendiri.",
+    "address": "Jl. Keputih, Surabaya",
+    "phone": "081331999567",
+    "latitude": -7.274570471486646,
+    "longitude": 112.7981573757436,
+    "placeGallery": ["/img/umkm/warung-emmak.png"],
+    "menuGallery": [
+      "/img/gallery-umkm/warung-emak/1.png",
+      "/img/gallery-umkm/warung-emak/2.png",
+      "/img/gallery-umkm/warung-emak/3.png",
+      "/img/gallery-umkm/warung-emak/4.png",
+      "/img/gallery-umkm/warung-emak/5.png"
+    ],
+    "googleMapsEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.703234741711!2d112.7981573757436!3d-7.274570471486646!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7fb29833b0019%3A0xba68733133ab2716!2sWARUNG%20EMMAK%20BU%20AISYATUN!5e0!3m2!1sid!2sid!4v1762162717109!5m2!1sid!2sid",
+    "rating": 4.5,
+    "isOpen": true,
+    "isFeatured": false,
+    "isWeeklyWow": false,
+    "facilities": ["Tempat Duduk", "Takeaway", "Parkir Motor"],
+    "products": [
+      {
+        "name": "Nasi Lodeh",
+        "price": 8000
+      },
+      {
+        "name": "Nasi Rawon",
+        "price": 14000
+      },
+      {
+        "name": "Nasi Pecel",
+        "price": 8000
+      },
+      {
+        "name": "Nasi Gulai",
+        "price": 14000
+      },
+      {
+        "name": "Nasi Campur",
+        "price": 8000
+      },
+      {
+        "name": "Aneka Lauk",
+        "price": 2000
+      }
+    ],
+    "operationalHours": [
+      {
+        "day": "Senin",
+        "hours": "06:00 - 20:00",
+        "isOpen": true
+      },
+      {
+        "day": "Selasa",
+        "hours": "06:00 - 20:00",
+        "isOpen": true
+      },
+      {
+        "day": "Rabu",
+        "hours": "06:00 - 20:00",
+        "isOpen": true
+      },
+      {
+        "day": "Kamis",
+        "hours": "06:00 - 20:00",
+        "isOpen": true
+      },
+      {
+        "day": "Jumat",
+        "hours": "06:00 - 20:00",
+        "isOpen": true
+      },
+      {
+        "day": "Sabtu",
+        "hours": "06:00 - 20:00",
+        "isOpen": true
+      },
+      {
+        "day": "Minggu",
+        "hours": "06:00 - 20:00",
+        "isOpen": true
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "YSL Motor",
+    "category": "Jasa",
+    "description": "Bengkel motor profesional dengan mekanik berpengalaman, melayani servis rutin hingga perbaikan berat.",
+    "story": "YSL Motor berdiri sejak 2012 dan telah dipercaya oleh ribuan pelanggan untuk merawat kendaraan mereka. Dengan tim mekanik yang profesional dan peralatan modern, kami memberikan layanan terbaik untuk menjaga motor Anda tetap prima. Kepuasan pelanggan adalah prioritas utama kami.",
+    "address": "Jl. Mulyosari, Surabaya",
+    "phone": "08153708090",
+    "latitude": -7.280935500000002,
+    "longitude": 112.78324219678954,
+    "placeGallery": ["/img/umkm/ysl-motor.png"],
+    "menuGallery": ["/img/gallery-umkm/ysl-motor/1.png"],
+    "googleMapsEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.647086384586!2d112.78324219678954!3d-7.280935500000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7fb4cc2a1ee31%3A0x486fbffdba221e98!2sYSL%20MOTOR!5e0!3m2!1sid!2sid!4v1762159124225!5m2!1sid!2sid",
+    "rating": 4.8,
+    "isOpen": true,
+    "isFeatured": true,
+    "isWeeklyWow": false,
+    "facilities": ["Ruang Tunggu", "Parkir Luas", "Garansi Servis"],
+    "products": [
+      {
+        "name": "Servis Ringan",
+        "price": 50000
+      },
+      {
+        "name": "Servis Berat",
+        "price": 150000
+      },
+      {
+        "name": "Ganti Oli",
+        "price": 35000
+      },
+      {
+        "name": "Tune Up",
+        "price": 75000
+      },
+      {
+        "name": "Ganti Ban",
+        "price": 100000
+      },
+      {
+        "name": "Cuci Motor",
+        "price": 15000
+      }
+    ],
+    "operationalHours": [
+      {
+        "day": "Senin",
+        "hours": "08:00 - 18:00",
+        "isOpen": true
+      },
+      {
+        "day": "Selasa",
+        "hours": "08:00 - 18:00",
+        "isOpen": true
+      },
+      {
+        "day": "Rabu",
+        "hours": "08:00 - 18:00",
+        "isOpen": true
+      },
+      {
+        "day": "Kamis",
+        "hours": "08:00 - 18:00",
+        "isOpen": true
+      },
+      {
+        "day": "Jumat",
+        "hours": "08:00 - 18:00",
+        "isOpen": true
+      },
+      {
+        "day": "Sabtu",
+        "hours": "08:00 - 16:00",
+        "isOpen": true
+      },
+      {
+        "day": "Minggu",
+        "hours": "Tutup",
+        "isOpen": false
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Nissa Juice",
+    "category": "Minuman",
+    "description": "Jus buah segar tanpa bahan pengawet dengan berbagai pilihan buah lokal dan tropis yang menyehatkan.",
+    "story": "Nissa Juice hadir sejak 2019 dengan misi menghadirkan minuman sehat dari buah-buahan segar pilihan. Kami tidak menggunakan bahan pengawet dan selalu memastikan kesegaran setiap gelas jus yang kami sajikan. Kesehatan pelanggan adalah yang utama.",
+    "address": "Jl. Keputih, Surabaya",
+    "phone": "081234567892",
+    "latitude": -7.280590099999995,
+    "longitude": 112.7837240967895,
+    "placeGallery": ["/img/umkm/nissa-juice.png"],
+    "menuGallery": ["/img/gallery-umkm/nissa-juice/1.png"],
+    "googleMapsEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.650134543729!2d112.7837240967895!3d-7.280590099999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7fa15c11f3b79%3A0xf8ef60ab49b0a5d3!2snissa%20juice!5e0!3m2!1sid!2sid!4v1762159196869!5m2!1sid!2sid",
+    "rating": 4.4,
+    "isOpen": true,
+    "isFeatured": false,
+    "isWeeklyWow": false,
+    "facilities": ["Takeaway", "Delivery", "Parkir"],
+    "products": [
+      {
+        "name": "Jus Alpukat",
+        "price": 12000
+      },
+      {
+        "name": "Jus Mangga",
+        "price": 10000
+      },
+      {
+        "name": "Jus Jeruk",
+        "price": 8000
+      },
+      {
+        "name": "Jus Strawberry",
+        "price": 15000
+      },
+      {
+        "name": "Jus Melon",
+        "price": 10000
+      },
+      {
+        "name": "Jus Jambu",
+        "price": 10000
+      }
+    ],
+    "operationalHours": [
+      {
+        "day": "Senin",
+        "hours": "08:00 - 20:00",
+        "isOpen": true
+      },
+      {
+        "day": "Selasa",
+        "hours": "08:00 - 20:00",
+        "isOpen": true
+      },
+      {
+        "day": "Rabu",
+        "hours": "08:00 - 20:00",
+        "isOpen": true
+      },
+      {
+        "day": "Kamis",
+        "hours": "08:00 - 20:00",
+        "isOpen": true
+      },
+      {
+        "day": "Jumat",
+        "hours": "08:00 - 20:00",
+        "isOpen": true
+      },
+      {
+        "day": "Sabtu",
+        "hours": "08:00 - 21:00",
+        "isOpen": true
+      },
+      {
+        "day": "Minggu",
+        "hours": "08:00 - 21:00",
+        "isOpen": true
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Pangkas Rambut Mas Joen",
+    "category": "Jasa",
+    "description": "Barbershop modern dengan layanan potong rambut profesional untuk pria dengan harga terjangkau.",
+    "story": "Mas Joen membuka barbershop ini sejak 2017 dengan pengalaman lebih dari 10 tahun di bidang tata rambut. Kami mengikuti perkembangan tren gaya rambut terkini sambil tetap mempertahankan nilai tradisional pelayanan yang ramah dan berkualitas.",
+    "address": "Jl. Keputih, Surabaya",
+    "phone": "082140720343",
+    "latitude": -7.281679,
+    "longitude": 112.78885650000001,
+    "placeGallery": ["/img/umkm/mas-joen.png"],
+    "menuGallery": ["/img/gallery-umkm/mas-joen/1.png"],
+    "googleMapsEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.640524500156!2d112.78885650000001!3d-7.281679!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7fb00205b9cd9%3A0xc05b9ebcad177d1c!2sPangkas%20Rambut%20Mas%20Joen!5e0!3m2!1sid!2sid!4v1762159000407!5m2!1sid!2sid",
+    "rating": 4.6,
+    "isOpen": true,
+    "isFeatured": false,
+    "isWeeklyWow": false,
+    "facilities": ["AC", "Parkir", "WiFi Gratis"],
+    "products": [
+      {
+        "name": "Potong Rambut",
+        "price": 20000
+      },
+      {
+        "name": "Potong + Cuci",
+        "price": 25000
+      },
+      {
+        "name": "Styling Rambut",
+        "price": 30000
+      },
+      {
+        "name": "Cukur Jenggot",
+        "price": 15000
+      },
+      {
+        "name": "Creambath",
+        "price": 35000
+      },
+      {
+        "name": "Hair Color",
+        "price": 50000
+      }
+    ],
+    "operationalHours": [
+      {
+        "day": "Senin",
+        "hours": "09:00 - 20:00",
+        "isOpen": true
+      },
+      {
+        "day": "Selasa",
+        "hours": "09:00 - 20:00",
+        "isOpen": true
+      },
+      {
+        "day": "Rabu",
+        "hours": "09:00 - 20:00",
+        "isOpen": true
+      },
+      {
+        "day": "Kamis",
+        "hours": "09:00 - 20:00",
+        "isOpen": true
+      },
+      {
+        "day": "Jumat",
+        "hours": "09:00 - 20:00",
+        "isOpen": true
+      },
+      {
+        "day": "Sabtu",
+        "hours": "09:00 - 21:00",
+        "isOpen": true
+      },
+      {
+        "day": "Minggu",
+        "hours": "09:00 - 21:00",
+        "isOpen": true
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Permak Jeans Tretan",
+    "category": "Jasa",
+    "description": "Jasa permak dan modifikasi jeans dengan hasil rapi dan profesional, cocok untuk custom style Anda.",
+    "story": "Permak Jeans Tretan dimulai dari hobi yang berkembang menjadi bisnis sejak 2016. Dengan keahlian khusus dalam modifikasi jeans, kami dapat mewujudkan ide custom jeans sesuai keinginan pelanggan. Setiap jahitan dikerjakan dengan teliti untuk hasil yang sempurna.",
+    "address": "Jl. Mulyosari, Surabaya",
+    "phone": "085733909098",
+    "latitude": -7.284731252813615,
+    "longitude": 112.78039198389818,
+    "placeGallery": ["/img/umkm/permak-tretan.png"],
+    "menuGallery": [],
+    "googleMapsEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.6135793454623!2d112.78039198389818!3d-7.284731252813615!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7fa3ff2a9af45%3A0xa28656c0a5e5bdaf!2sPermak%20Jeans%20Tretan!5e0!3m2!1sid!2sid!4v1762158906686!5m2!1sid!2sid",
+    "rating": 4.7,
+    "isOpen": true,
+    "isFeatured": false,
+    "isWeeklyWow": false,
+    "facilities": ["Custom Design", "Konsultasi Gratis"],
+    "products": [
+      {
+        "name": "Permak Celana",
+        "price": 25000
+      },
+      {
+        "name": "Modifikasi Jeans",
+        "price": 50000
+      },
+      {
+        "name": "Repair Jeans",
+        "price": 30000
+      },
+      {
+        "name": "Custom Distressed",
+        "price": 40000
+      },
+      {
+        "name": "Tambah Patch",
+        "price": 20000
+      }
+    ],
+    "operationalHours": [
+      {
+        "day": "Senin",
+        "hours": "09:00 - 17:00",
+        "isOpen": true
+      },
+      {
+        "day": "Selasa",
+        "hours": "09:00 - 17:00",
+        "isOpen": true
+      },
+      {
+        "day": "Rabu",
+        "hours": "09:00 - 17:00",
+        "isOpen": true
+      },
+      {
+        "day": "Kamis",
+        "hours": "09:00 - 17:00",
+        "isOpen": true
+      },
+      {
+        "day": "Jumat",
+        "hours": "09:00 - 17:00",
+        "isOpen": true
+      },
+      {
+        "day": "Sabtu",
+        "hours": "09:00 - 15:00",
+        "isOpen": true
+      },
+      {
+        "day": "Minggu",
+        "hours": "Tutup",
+        "isOpen": false
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Warung Mak Ni",
+    "category": "Makanan",
+    "description": "Warung makan dengan menu khas Jawa Timur yang autentik dan harga bersahabat, favorit mahasiswa dan warga sekitar.",
+    "story": "Warung Mak Ni telah berdiri sejak 2008 dan menjadi langganan tetap mahasiswa serta warga sekitar. Dengan cita rasa masakan rumahan yang khas dan porsi yang mengenyangkan, warung ini selalu ramai dikunjungi terutama saat jam makan siang.",
+    "address": "Jl. Keputih, Surabaya",
+    "phone": "085733335656",
+    "latitude": -7.275423699999999,
+    "longitude": 112.80096789999999,
+    "placeGallery": ["/img/umkm/warung-mak-ni.png"],
+    "menuGallery": [
+      "/img/gallery-umkm/warung-mak-ni/1.png",
+      "/img/gallery-umkm/warung-mak-ni/2.png",
+      "/img/gallery-umkm/warung-mak-ni/3.png"
+    ],
+    "googleMapsEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4694.610407094671!2d112.80096789999999!3d-7.275423699999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x51044b7663c7505%3A0x7c683201debe70cf!2sWarung%20Mak%20Ni!5e1!3m2!1sid!2sid!4v1762158509507!5m2!1sid!2sid",
+    "rating": 4.3,
+    "isOpen": true,
+    "isFeatured": false,
+    "isWeeklyWow": false,
+    "facilities": ["Tempat Duduk", "Takeaway", "Harga Mahasiswa"],
+    "products": [
+      {
+        "name": "Nasi Pecel",
+        "price": 8000
+      },
+      {
+        "name": "Nasi Campur",
+        "price": 10000
+      },
+      {
+        "name": "Soto Lamongan",
+        "price": 12000
+      },
+      {
+        "name": "Nasi Goreng",
+        "price": 10000
+      },
+      {
+        "name": "Mie Goreng",
+        "price": 10000
+      },
+      {
+        "name": "Tempe Mendoan",
+        "price": 5000
+      }
+    ],
+    "operationalHours": [
+      {
+        "day": "Senin",
+        "hours": "06:00 - 20:00",
+        "isOpen": true
+      },
+      {
+        "day": "Selasa",
+        "hours": "06:00 - 20:00",
+        "isOpen": true
+      },
+      {
+        "day": "Rabu",
+        "hours": "06:00 - 20:00",
+        "isOpen": true
+      },
+      {
+        "day": "Kamis",
+        "hours": "06:00 - 20:00",
+        "isOpen": true
+      },
+      {
+        "day": "Jumat",
+        "hours": "06:00 - 20:00",
+        "isOpen": true
+      },
+      {
+        "day": "Sabtu",
+        "hours": "06:00 - 20:00",
+        "isOpen": true
+      },
+      {
+        "day": "Minggu",
+        "hours": "06:00 - 14:00",
+        "isOpen": true
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Bubur Kepagian Keputih",
+    "category": "Makanan",
+    "description": "Bubur ayam hangat dengan topping lengkap, sempurna untuk sarapan pagi yang mengenyangkan dan bergizi.",
+    "story": "Bubur Kepagian hadir sejak 2014 dengan menu bubur ayam yang legendaris. Setiap pagi kami menyajikan bubur hangat dengan ayam suwir, telur, dan topping lainnya yang melimpah. Resep turun temurun kami membuat bubur ini menjadi favorit untuk memulai hari.",
+    "address": "Jl. Keputih, Surabaya",
+    "phone": "085878425266",
+    "latitude": -7.2893881,
+    "longitude": 112.80024399999999,
+    "placeGallery": ["/img/umkm/bubur-kepagian.png"],
+    "menuGallery": [
+      "/img/gallery-umkm/bubur-kepagian/1.png",
+      "/img/gallery-umkm/bubur-kepagian/2.png",
+      "/img/gallery-umkm/bubur-kepagian/3.png",
+      "/img/gallery-umkm/bubur-kepagian/4.png",
+      "/img/gallery-umkm/bubur-kepagian/5.png"
+    ],
+    "googleMapsEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4694.464191999396!2d112.80024399999999!3d-7.2893881!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7fb55f8c6d1b5%3A0xa1ddcc9d177dbd9f!2sBubur%20Kepagian%20Keputih!5e1!3m2!1sid!2sid!4v1762158531864!5m2!1sid!2sid",
+    "rating": 4.5,
+    "isOpen": true,
+    "isFeatured": false,
+    "isWeeklyWow": true,
+    "facilities": ["Tempat Duduk", "Takeaway", "Parkir"],
+    "products": [
+      {
+        "name": "Bubur Ayam Original",
+        "price": 10000
+      },
+      {
+        "name": "Bubur Ayam Spesial",
+        "price": 13000
+      },
+      {
+        "name": "Bubur Ayam + Telur",
+        "price": 12000
+      },
+      {
+        "name": "Nasi Kuning",
+        "price": 8000
+      },
+      {
+        "name": "Nasi Uduk",
+        "price": 8000
+      }
+    ],
+    "operationalHours": [
+      {
+        "day": "Senin",
+        "hours": "05:00 - 11:00",
+        "isOpen": true
+      },
+      {
+        "day": "Selasa",
+        "hours": "05:00 - 11:00",
+        "isOpen": true
+      },
+      {
+        "day": "Rabu",
+        "hours": "05:00 - 11:00",
+        "isOpen": true
+      },
+      {
+        "day": "Kamis",
+        "hours": "05:00 - 11:00",
+        "isOpen": true
+      },
+      {
+        "day": "Jumat",
+        "hours": "05:00 - 11:00",
+        "isOpen": true
+      },
+      {
+        "day": "Sabtu",
+        "hours": "05:00 - 12:00",
+        "isOpen": true
+      },
+      {
+        "day": "Minggu",
+        "hours": "05:00 - 12:00",
+        "isOpen": true
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Depot J-One",
+    "category": "Makanan",
+    "description": "Depot dengan menu masakan Indonesia lengkap, dari nasi goreng hingga menu Chinese food dengan cita rasa istimewa.",
+    "story": "Depot J-One berdiri sejak 2013 dan dikenal dengan variasi menu yang lengkap. Dari masakan Nusantara hingga Chinese food, semua tersedia dengan cita rasa yang konsisten dan kualitas bahan baku pilihan. Tempat favorit untuk makan bersama keluarga.",
+    "address": "Jl. Keputih, Surabaya",
+    "phone": "081231199758",
+    "latitude": -7.2874756,
+    "longitude": 112.79455200000001,
+    "placeGallery": ["/img/umkm/depot-j-one.png"],
+    "menuGallery": [
+      "/img/gallery-umkm/depot-j-one/1.png",
+      "/img/gallery-umkm/depot-j-one/2.png",
+      "/img/gallery-umkm/depot-j-one/3.png",
+      "/img/gallery-umkm/depot-j-one/4.png",
+      "/img/gallery-umkm/depot-j-one/5.png",
+      "/img/gallery-umkm/depot-j-one/6.png"
+    ],
+    "googleMapsEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4694.484233426978!2d112.79455200000001!3d-7.2874756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7fa6c423dccdb%3A0x7b849481ae3113ab!2sDepot%20J-One!5e1!3m2!1sid!2sid!4v1762158691139!5m2!1sid!2sid",
+    "rating": 4.6,
+    "isOpen": true,
+    "isFeatured": true,
+    "isWeeklyWow": false,
+    "facilities": ["AC", "Tempat Luas", "Parkir", "WiFi Gratis"],
+    "products": [
+      {
+        "name": "Nasi Goreng Spesial",
+        "price": 18000
+      },
+      {
+        "name": "Cap Cay",
+        "price": 20000
+      },
+      {
+        "name": "Ayam Koloke",
+        "price": 25000
+      },
+      {
+        "name": "Fuyunghai",
+        "price": 20000
+      },
+      {
+        "name": "Mie Goreng",
+        "price": 15000
+      },
+      {
+        "name": "Nasi Campur",
+        "price": 15000
+      }
+    ],
+    "operationalHours": [
+      {
+        "day": "Senin",
+        "hours": "10:00 - 22:00",
+        "isOpen": true
+      },
+      {
+        "day": "Selasa",
+        "hours": "10:00 - 22:00",
+        "isOpen": true
+      },
+      {
+        "day": "Rabu",
+        "hours": "10:00 - 22:00",
+        "isOpen": true
+      },
+      {
+        "day": "Kamis",
+        "hours": "10:00 - 22:00",
+        "isOpen": true
+      },
+      {
+        "day": "Jumat",
+        "hours": "10:00 - 23:00",
+        "isOpen": true
+      },
+      {
+        "day": "Sabtu",
+        "hours": "10:00 - 23:00",
+        "isOpen": true
+      },
+      {
+        "day": "Minggu",
+        "hours": "10:00 - 23:00",
+        "isOpen": true
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Ryns Laundry Mulyosari",
+    "category": "Jasa",
+    "description": "Layanan laundry kiloan dan satuan dengan harga terjangkau, hasil bersih wangi dan rapi.",
+    "story": "Ryns Laundry hadir sejak 2017 untuk membantu masyarakat dengan layanan laundry berkualitas. Dengan peralatan modern dan deterjen ramah lingkungan, kami memastikan pakaian Anda bersih, wangi, dan terawat dengan baik. Kepercayaan pelanggan adalah aset terbesar kami.",
+    "address": "Jl. Mulyosari, Surabaya",
+    "phone": "081234567893",
+    "latitude": -7.2738318,
+    "longitude": 112.7977944,
+    "placeGallery": ["/img/umkm/ryns-laundry.png"],
+    "menuGallery": [
+      "/img/gallery-umkm/ryns-laundry/1.png",
+      "/img/gallery-umkm/ryns-laundry/2.png"
+    ],
+    "googleMapsEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15830.83899073244!2d112.7977944!3d-7.2738318!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7fb918ecfacdf%3A0xe6b1971135281838!2sRyns%20laundry%20Mulyosari!5e0!3m2!1sid!2sid!4v1762158421405!5m2!1sid!2sid",
+    "rating": 4.5,
+    "isOpen": true,
+    "isFeatured": false,
+    "isWeeklyWow": false,
+    "facilities": ["Antar Jemput", "Express Service", "Membership"],
+    "products": [
+      {
+        "name": "Cuci Kering (per kg)",
+        "price": 5000
+      },
+      {
+        "name": "Cuci Setrika (per kg)",
+        "price": 7000
+      },
+      {
+        "name": "Setrika Saja (per kg)",
+        "price": 4000
+      },
+      {
+        "name": "Cuci Sepatu",
+        "price": 20000
+      },
+      {
+        "name": "Cuci Karpet",
+        "price": 15000
+      },
+      {
+        "name": "Express 1 Hari",
+        "price": 10000
+      }
+    ],
+    "operationalHours": [
+      {
+        "day": "Senin",
+        "hours": "08:00 - 20:00",
+        "isOpen": true
+      },
+      {
+        "day": "Selasa",
+        "hours": "08:00 - 20:00",
+        "isOpen": true
+      },
+      {
+        "day": "Rabu",
+        "hours": "08:00 - 20:00",
+        "isOpen": true
+      },
+      {
+        "day": "Kamis",
+        "hours": "08:00 - 20:00",
+        "isOpen": true
+      },
+      {
+        "day": "Jumat",
+        "hours": "08:00 - 20:00",
+        "isOpen": true
+      },
+      {
+        "day": "Sabtu",
+        "hours": "08:00 - 20:00",
+        "isOpen": true
+      },
+      {
+        "day": "Minggu",
+        "hours": "08:00 - 18:00",
+        "isOpen": true
+      }
+    ]
+  }
+]
